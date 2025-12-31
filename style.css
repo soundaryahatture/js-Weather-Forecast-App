@@ -1,0 +1,109 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(120deg,rgb(238, 7, 246),rgb(88, 53, 244));
+    display: grid;
+    place-content: center;
+}
+
+.container{
+    width: 450px;
+    background: linear-gradient(120deg,rgb(245, 88, 250),rgb(121, 93, 249));
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid black;
+}
+
+.container .title{
+    width: 100%;
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+
+.container .input-field{
+    width: 100%;
+    margin: 20px 0;
+    border: 2px solid purple;
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 0;
+}
+
+.container .input-field:focus-within{
+    border: 2px solid white;
+}
+
+.container .input-field input{
+    width: 75%;
+    padding: 10px;
+    outline: none;
+    border: none;
+}
+
+.container .input-field button{
+    width: 25%;
+    padding: 10px;
+    background: purple;
+    outline: none;
+    border: none;
+    cursor: pointer;
+    font-weight: 550;
+    transition: all ease-in 0.3s;
+}
+
+.container .input-field button{
+    transition: all ease-in0.3s;
+    color: white;
+}
+
+.container .input-field button:active{
+    background: black;
+    color: white;
+}
+.container .information{
+    width: 100%;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.container .information .field{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    border: 1px solid black;
+}
+
+.container .information .field:nth-child(even){
+    background: rgb(238, 7, 246);
+    text-align: start;
+    width: 120px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.container .information .field:nth-child(odd){
+    background: rgb(113, 81, 252);
+    text-align: start;
+    width: 120px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.container .information .field label{
+    font-weight: 550;
+    font-size: 13px;
+}
